@@ -4,6 +4,9 @@ Bare-metal AVR firmware for an Arduino Uno that sweeps an ultrasonic sensor on a
 
 No Arduino framework. No libraries for PWM, ADC, UART, or the HC-SR04. Everything is register-level C on the ATmega328P, with a Python client for visualization.
 
+<img width="4284" height="5712" alt="IMG_1758" src="https://github.com/user-attachments/assets/53b54a1a-3e4a-4f1f-a1a2-d3353319f6ab" />
+
+
 ---
 
 ## What it does
@@ -37,6 +40,9 @@ The MCU streams readings over USB serial. A Matplotlib polar plot fades echoes i
 | Potentiometer **wiper** | A0 | `ADC0` |
 
 ### Wiring
+
+<img width="4284" height="5712" alt="IMG_1752" src="https://github.com/user-attachments/assets/a51852db-b433-48b2-96b6-1067f259e3af" />
+
 
 ```
 HC-SR04
